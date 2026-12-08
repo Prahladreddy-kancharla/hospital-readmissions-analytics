@@ -1,0 +1,7 @@
+question,test,statistic,p_value,effect_size,effect_measure,detail,significant_at_0_05
+Do readmission ratios differ by ownership group?,Kruskal-Wallis,49.39026166675914,1.88382670521756e-11,0.016012661041283634,epsilon squared,For-profit: median 1.0072 (n=688); Government: median 1.0081 (n=439); Non-profit: median 0.9977 (n=1896),True
+Are for-profit hospitals' ratios higher than non-profits'?,Mann-Whitney U,754414.5,1.0865615053011339e-09,0.15668006697085657,rank-biserial (positive = for-profit higher),median for-profit 1.0072 vs non-profit 0.9977,True
+Is having excess readmissions (ERR > 1) associated with ownership?,Chi-square (dof=2),37.3833864063239,7.626069948654946e-09,0.11120395832038102,Cramér's V,For-profit: 58.0% above 1; Government: 59.7% above 1; Non-profit: 47.2% above 1,True
+Do higher-rated hospitals have lower readmission ratios?,Spearman correlation,-0.5595423857472417,3.4900291573627864e-248,-0.5595423857472417,Spearman rho,n=3017 rated hospitals,True
+Is hospital volume related to the readmission ratio?,Spearman correlation,0.0032412738809476653,0.8586146893984207,0.0032412738809476653,Spearman rho,n=3023 hospitals,False
+Do large hospitals' ratios vary more than small hospitals'?,"Brown-Forsythe (Levene, median-centred)",140.57293524342649,9.370268680992811e-31,1.7381856741967692,SD ratio (largest 20% / smallest 20%),SD smallest 20%: 0.0288; SD largest 20%: 0.0500,True

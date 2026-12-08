@@ -1,0 +1,4 @@
+ownership_group,hospitals,median_hospital_err,mean_hospital_err,pct_hospitals_above_1,pct_above_on_every_condition
+Government,439,1.0081,1.0069,59.7,21.4
+For-profit,688,1.0072,1.0095,58.0,22.2
+Non-profit,1896,0.9977,0.9973,47.2,13.7

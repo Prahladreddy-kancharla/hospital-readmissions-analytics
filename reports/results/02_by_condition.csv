@@ -1,0 +1,7 @@
+condition,hospitals,median_err,p10_err,p90_err,pct_above_expected,avg_predicted_rate_pct,avg_expected_rate_pct,discharges
+Heart failure,2726,0.9999,0.9345,1.0713,49.9,19.52,19.48,954273.0
+COPD,2614,1.0006,0.936,1.069,50.6,17.46,17.44,909462.0
+Pneumonia,2737,1.0006,0.9324,1.0717,50.3,16.47,16.48,958178.0
+Heart attack,1837,1.0012,0.9312,1.0675,50.7,13.51,13.51,647325.0
+Bypass surgery,840,1.0004,0.9391,1.0688,50.4,10.48,10.49,197912.0
+Hip/knee replacement,2089,1.0001,0.9363,1.0657,50.1,4.49,4.49,531388.0

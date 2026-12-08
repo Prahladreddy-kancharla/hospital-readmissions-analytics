@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+
+      # Run the analysis on the real CMS files; fall back to sample data if
+      # data.cms.gov can't be reached. The report says which one it used.
+      - name: Analysis
+        run: |
+          python src/download_cms_data.py || python src/generate_sample_data.py
+          python src/run_analysis.py
+          python src/write_report.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: readmissions-report
+          path: reports/

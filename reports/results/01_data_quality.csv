@@ -1,0 +1,7 @@
+condition,rows_in_file,rows_scored,pct_not_scored,readmission_count_suppressed,footnotes_seen,hrrp_hospitals_missing_from_info,critical_access_hospitals_not_in_hrrp
+Bypass surgery,856,840,1.9,252,1,0,1067
+COPD,2625,2614,0.4,121,1,0,1067
+Heart attack,1841,1837,0.2,151,1,0,1067
+Heart failure,2738,2726,0.4,95,1,0,1067
+Hip/knee replacement,2110,2089,1.0,1342,1,0,1067
+Pneumonia,2752,2737,0.5,140,1,0,1067
